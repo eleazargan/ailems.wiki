@@ -7,6 +7,10 @@ The Library Expert Management System (LEMS), is an enterprise resource planning 
 4. Patrons will be able to check which books they have/are borrowing.
 5. Patrons will be able to make orders on the books.
 
+# Users
+1. Staffs
+2. Patrons
+
 # Technical Description
 1. Knowledge Base using PROLOG
 2. Java Interface
